@@ -1,0 +1,7 @@
+venv/
+.DS_Store
+*.class
+temp_gen_img.py
+Laporan_PBO_Teori_*.html
+Laporan_PBO_Teori_*.pdf
+image/temp_diagram.png
